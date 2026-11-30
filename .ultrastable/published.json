@@ -1,7 +1,7 @@
 {
  "rule": "FLEET-MAP-1",
  "source": "ultrastable/ultrastable seed/",
- "source_sha": "b784745ca",
+ "source_sha": "8886a3954",
  "digests": {
   ".claude/settings.json": "3befd0643b446cccf9d7eb1c4972da3ef184146d",
   ".devcontainer/devcontainer.json": "09e005d0f8f47658c3cee7b72b958c316d76312c",
@@ -225,7 +225,7 @@
   "scripts/prsize.py": "bd0e0ba98e50b4827bf426218e6283af297fe83d",
   "scripts/redteam.py": "2a7e12bae0947e405968840a41ef50780f431a10",
   "scripts/repoconform.py": "4d8c89fdad5d26f23282bf439251ff943c81528f",
-  "scripts/resolve_generated.py": "29275f246d064a9e278ebf3005b1715feb8cccbc",
+  "scripts/resolve_generated.py": "4d9745aa9b5a0c1b3812797414f3ec42990f6c39",
   "scripts/seedadmit.py": "e747186463017b3323ad9850d4a0272c44af84ea",
   "scripts/seedlife.py": "8610d7a524b23ff82082c54d82c3f5eb6fa2afd5",
   "scripts/specgate.py": "7705b30a633bcada61185d0c128517d6699c413f",
