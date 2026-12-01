@@ -1,7 +1,7 @@
 {
  "rule": "FLEET-MAP-1",
  "source": "ultrastable/ultrastable seed/",
- "source_sha": "25da9d625",
+ "source_sha": "787a289a1",
  "digests": {
   ".claude/settings.json": "3befd0643b446cccf9d7eb1c4972da3ef184146d",
   ".devcontainer/devcontainer.json": "09e005d0f8f47658c3cee7b72b958c316d76312c",
@@ -579,6 +579,7 @@
   "worker/test/spec-33-merge-lane.test.js": "9f104c7bb1c0a799b9ba636ff4ac5cb739c58078",
   "worker/test/spec-33-sweep-gate.test.js": "bf0d062cbcb5863bbbc0a56e01c2310390b08693",
   "worker/test/spend.test.js": "3e0311d9f8fd33c02d6a87fc6f131b42ad5543da",
+  "worker/test/std14_support.test.js": "00366411813836efe786247794d3dd4bcf5283e6",
   "worker/test/stickiness.test.js": "7e2fe0ebf894e9d90e9fc7a51c40669c86753ee2",
   "worker/test/subreq.test.js": "b201ed17a8233cf0424af55607a3074acbb2bccd",
   "worker/test/sweeper.test.js": "5c64772aa62bc02b039c0bdb49b99964c14e7c9a",
