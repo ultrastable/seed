@@ -1,7 +1,7 @@
 {
  "rule": "FLEET-MAP-1",
  "source": "ultrastable/ultrastable seed/",
- "source_sha": "123ca9c82",
+ "source_sha": "7b2e8cff8",
  "digests": {
   ".claude/settings.json": "3befd0643b446cccf9d7eb1c4972da3ef184146d",
   ".devcontainer/devcontainer.json": "09e005d0f8f47658c3cee7b72b958c316d76312c",
@@ -157,7 +157,7 @@
   "outreach/profiles.template.json": "866be2bd61256652eaa90846e58dee7278c179ff",
   "outreach/prospects.json": "8b07aa9124bb3abac5e9f0e2712b8f018e4d1a60",
   "outreach/suppression.json": "3f5637b612661e05d7ac00de4c71cef22fa6a043",
-  "package.json": "4c4b72f8f3b05319d24c919a2055c12bbaacad59",
+  "package.json": "39d790293947c9d8aff3df237c3b5c9e25712371",
   "plugins/SCOPE.json": "a93679c09a741321dcfe6d0cb3b3c55182e568f0",
   "plugins/__init__.py": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
   "plugins/__main__.py": "95b3e142e57dd1c22c5649100b4388688a12c406",
