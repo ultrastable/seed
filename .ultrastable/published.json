@@ -1,7 +1,7 @@
 {
  "rule": "FLEET-MAP-1",
  "source": "ultrastable/ultrastable seed/",
- "source_sha": "71331100d",
+ "source_sha": "47bf3c29e",
  "digests": {
   ".claude/settings.json": "3befd0643b446cccf9d7eb1c4972da3ef184146d",
   ".devcontainer/devcontainer.json": "09e005d0f8f47658c3cee7b72b958c316d76312c",
@@ -389,7 +389,7 @@
   "worker/src/knowledge.js": "483f6d27e5d5f91b8114a7fa4a9bf25a47c0f9c7",
   "worker/src/lane.js": "127a57b0d909a66226b2379fa78a6aac4a713304",
   "worker/src/lanemerge.js": "609929c9e11a8fc7ee9ed769843387e525dbcd0b",
-  "worker/src/livechanges.js": "ff8936d3a0200526298ee8ab137fa23933d695f3",
+  "worker/src/livechanges.js": "346e3ffce911883464014ad51b8063a3308cbdf1",
   "worker/src/maincommit.js": "7a736b74b01746d096937d82ed74d9745974ac2b",
   "worker/src/managers.js": "b8d8f4bc43627326b9063dd56ed6242c02d86287",
   "worker/src/mergenow.js": "aaa8a8d9d88476122687a47fa954595d7f3a7928",
@@ -493,7 +493,7 @@
   "worker/test/knowledge.test.js": "18769b54dfeac03abc2a0e6313a4ae923bcbe249",
   "worker/test/lane.test.js": "fc47c65c8ea38016235b557cee881d73efac8462",
   "worker/test/lanemerge.test.js": "c09348a1dc961fb6f60ddbfdc5d75fc97380900f",
-  "worker/test/livechanges.test.js": "04a32f0246cbfc0b4267a96324972972729445b4",
+  "worker/test/livechanges.test.js": "3ea264b215b25fdb8b9e89cfce11c44b21a8256a",
   "worker/test/loopship.test.js": "fe47527ec48109638b861391a08bba37042dfc58",
   "worker/test/maincommit.test.js": "28a562c3fcfb5cf060b918ecfcd24581b0e78dd6",
   "worker/test/managers.test.js": "b9fb1cedb02b935566521ee6e37e0cb613f674ad",
