@@ -1,7 +1,7 @@
 {
  "rule": "FLEET-MAP-1",
  "source": "ultrastable/ultrastable seed/",
- "source_sha": "c128fa914",
+ "source_sha": "3728b5e4c",
  "digests": {
   ".claude/settings.json": "3befd0643b446cccf9d7eb1c4972da3ef184146d",
   ".devcontainer/devcontainer.json": "09e005d0f8f47658c3cee7b72b958c316d76312c",
@@ -350,7 +350,7 @@
   "worker/src/auth/state.js": "0f2af53db999067cb15386402f7ee89027c30ea0",
   "worker/src/auth/store.js": "aeacc4e6063746e6900ffb0894a1b851e9c5f75e",
   "worker/src/beatstats.js": "3318c14f34cf21930a30355d449826eae50a166e",
-  "worker/src/budget.js": "d25a40d7c8ae53a3e51e73fd8d08df652becc8e8",
+  "worker/src/budget.js": "e54e63a3369fdc1ce492a737a57eeb642091fc36",
   "worker/src/cfalerts.js": "67ef5b16acd8be0337eee1e578240ca0919ec175",
   "worker/src/chain.js": "f9318ffb175d0bab1a2db9b1ca72108842af1413",
   "worker/src/cloudevents.js": "d1e7cb0a3d620a40678e84025933ea987d1369cc",
