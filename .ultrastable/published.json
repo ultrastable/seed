@@ -1,7 +1,7 @@
 {
  "rule": "FLEET-MAP-1",
  "source": "ultrastable/ultrastable seed/",
- "source_sha": "47bf3c29e",
+ "source_sha": "01384a206",
  "digests": {
   ".claude/settings.json": "3befd0643b446cccf9d7eb1c4972da3ef184146d",
   ".devcontainer/devcontainer.json": "09e005d0f8f47658c3cee7b72b958c316d76312c",
@@ -361,7 +361,7 @@
   "worker/src/critloop.js": "b67f54373a4792a96a63422cd1cb02b3ea368557",
   "worker/src/cutover.js": "64172bb8543e610708ab6da34a7f2aeafbd9bac2",
   "worker/src/d1snapshot.js": "a5b54de5266046894f979844f80230d48612b40b",
-  "worker/src/datagraph.js": "2a12bb49c49b1205002c72b7186efea684282430",
+  "worker/src/datagraph.js": "55acc3dcce6329810d3ffc470e8393c89bd6eb46",
   "worker/src/decisions.js": "3e2852faecd959b9eaa5507d0a267e9b05fee84c",
   "worker/src/declared.js": "e83c32ba692ca41383ffda6d089baf8319a70316",
   "worker/src/discover.js": "7d9f5920b6e3fc419de27afced4638aa9c52dc44",
@@ -466,7 +466,7 @@
   "worker/test/cutover.test.js": "68b80fe474033817dbe214d83a848db74a01636e",
   "worker/test/d1shim.js": "2bd7eee6c286d26f14c3b78e4304aa9645406d23",
   "worker/test/d1snapshot.test.js": "3d907415f0892514b9ee5c25839fd27b536e1bb0",
-  "worker/test/datagraph.test.js": "4b97f7042dea03eb6f462b165326a9579ebd6cb7",
+  "worker/test/datagraph.test.js": "a82a2e197e9194327a3d3401428a71219dfc977b",
   "worker/test/dbsize.test.js": "ce98540cd4481a1e12e53746d43a8d9361cea60f",
   "worker/test/decisions.test.js": "7bdf17f0e514f16ec66f329ad59f3a45d9118c52",
   "worker/test/declared.test.js": "34c16a917d632cd3f2b130685cd489cc67433a15",
