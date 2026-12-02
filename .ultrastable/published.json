@@ -1,7 +1,7 @@
 {
  "rule": "FLEET-MAP-1",
  "source": "ultrastable/ultrastable seed/",
- "source_sha": "4f5f075b4",
+ "source_sha": "45a63da51",
  "digests": {
   ".claude/settings.json": "3befd0643b446cccf9d7eb1c4972da3ef184146d",
   ".devcontainer/devcontainer.json": "09e005d0f8f47658c3cee7b72b958c316d76312c",
@@ -208,7 +208,7 @@
   "scripts/branch_cleanup.py": "31bdfe2162683b2f2c9e357986f2c6c4457e7f95",
   "scripts/check_memory.py": "f71e4d94d38178a5cbd3b44318f534738b5b1b9f",
   "scripts/check_readmes.py": "e684a6b74f30a9f82370d6c95c96c9ce02058a15",
-  "scripts/claims.py": "9f07302f217959abbdefeb799f3d6d1cc9a4dc9c",
+  "scripts/claims.py": "51f161c9f158c141cc6113a9cbf226a3857eb4d6",
   "scripts/constitution.py": "2c4ecdb620d093e99aa2270e869828f960b0dcb9",
   "scripts/coupling.py": "a9af816d783db563161badf87309a11dcae999ef",
   "scripts/deprot.py": "fbb6d59e3fd984d0577e79d6e44c82538b3d40f1",
