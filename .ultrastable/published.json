@@ -1,7 +1,7 @@
 {
  "rule": "FLEET-MAP-1",
  "source": "ultrastable/ultrastable seed/",
- "source_sha": "01384a206",
+ "source_sha": "4f5f075b4",
  "digests": {
   ".claude/settings.json": "3befd0643b446cccf9d7eb1c4972da3ef184146d",
   ".devcontainer/devcontainer.json": "09e005d0f8f47658c3cee7b72b958c316d76312c",
@@ -350,7 +350,7 @@
   "worker/src/auth/state.js": "0f2af53db999067cb15386402f7ee89027c30ea0",
   "worker/src/auth/store.js": "aeacc4e6063746e6900ffb0894a1b851e9c5f75e",
   "worker/src/beatstats.js": "3318c14f34cf21930a30355d449826eae50a166e",
-  "worker/src/budget.js": "d00f1cce313cc07591470988a18a4cfb391b0900",
+  "worker/src/budget.js": "3bd76a897d390bb4bf2796c4be7893f56fb6ddf1",
   "worker/src/cfalerts.js": "67ef5b16acd8be0337eee1e578240ca0919ec175",
   "worker/src/cloudevents.js": "d1e7cb0a3d620a40678e84025933ea987d1369cc",
   "worker/src/codeagent.js": "52875e28e5b808076cdf1325dadc5296a418ee85",
@@ -452,7 +452,7 @@
   "worker/test/auth.test.js": "aed6874aa6c3c67c583428cf229fa8efcb439ce0",
   "worker/test/bind.test.js": "fab23e65c0e883af3367e1759f501c21ec8c5c2b",
   "worker/test/bootaccept.test.js": "47309e2206aeab89918e096886341c3f060f30d5",
-  "worker/test/budget.test.js": "98fc99f69deffaf5396ec88f53bc19eab4e0be5b",
+  "worker/test/budget.test.js": "9c7558a173c8a5fb66fdb1444c27e8388fb3ff6c",
   "worker/test/cfalerts.test.js": "598b27a720853202f30cc014222fba1730bfe684",
   "worker/test/cloudevents.kit.test.js": "26b115786545ecfcaee006773a993dbdbcdfdf07",
   "worker/test/cloudevents.test.js": "5f5d0198855a59c0213740ab9dcc4775755b71bf",
